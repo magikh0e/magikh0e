@@ -14,6 +14,8 @@ visitor@github:~$ ls ~/projects/
 <p align="center">
   <a href="https://github.com/magikh0e/pueo"><img src="https://raw.githubusercontent.com/magikh0e/pueo/pueo/assets/logo-512.png" height="185" alt="Pueo"></a>
   &nbsp;
+  <a href="https://github.com/magikh0e/surveillance-signatures"><img src="https://raw.githubusercontent.com/magikh0e/surveillance-signatures/main/assets/logo-512.png" height="185" alt="surveillance-signatures"></a>
+  &nbsp;
   <a href="https://github.com/magikh0e/FlipperZero_Stuff"><img src="https://raw.githubusercontent.com/magikh0e/FlipperZero_Stuff/main/assets/logo-512.png" height="185" alt="Flipper Zero Stuff"></a>
   &nbsp;
   <a href="https://github.com/magikh0e/cvescope"><img src="https://raw.githubusercontent.com/magikh0e/cvescope/main/assets/cvescope-badge.webp?v=2" height="185" alt="CVE Scope"></a>
